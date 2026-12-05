@@ -543,7 +543,7 @@ checksum = "6d43a04d8753f35258c91f8ec639f792891f748a1edbd759cf1dcea3382ad83c"
 
 [[package]]
 name = "cf-cli"
-version = "1.4.5"
+version = "1.4.6"
 dependencies = [
  "anyhow",
  "cf-core",
@@ -555,7 +555,7 @@ dependencies = [
 
 [[package]]
 name = "cf-core"
-version = "1.4.5"
+version = "1.4.6"
 dependencies = [
  "anyhow",
  "chrono",
@@ -689,7 +689,7 @@ checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 
 [[package]]
 name = "cleanflow-app"
-version = "1.4.5"
+version = "1.4.6"
 dependencies = [
  "anyhow",
  "cf-core",
