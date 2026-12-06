@@ -6,6 +6,19 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), [Semantic Vers
 
 ---
 
+## [1.4.8] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.4.7, each with green checks:
+
+- chore(deps): bump the npm group across 1 directory with 11 updates (#102)
+- ci(dependabot): monatlich und gruppiert (#109)
+- chore(ci): bump the actions group across 1 directory with 6 updates (#111)
+- chore(deps): bump the cargo group with 8 updates (#110)
+
+---
+
 ## [1.4.7] - 2026-12-05
 
 ### Fixed
